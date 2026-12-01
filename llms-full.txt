@@ -1,0 +1,393 @@
+# 01+ 名校背景提升 · 完整内容
+
+来源：https://01plus.ai · 更新：2026-11-04
+
+## 录取结果 2024–2026
+### 麻省理工学院（MIT）· 5 位学生
+- 智慧回收平台 · Elena · 经济学
+- 新药临床试验匹配平台 · Jasmine · 生物学
+- 盲人辅助导航系统 · Katherine · 计算机科学
+- 健身营养智能推荐平台 · Quinn · 神经科学
+- 个人网页生成平台 · Rex · 数学
+
+### 哈佛大学（Harvard）· 3 位学生
+- 少儿新闻平台 · Gina · 传媒
+- 校园餐厅食物浪费管理平台 · John · 商学
+- 女权与女性安全平台 · Rella · 商学
+
+### 斯坦福大学（Stanford）· 12 位学生
+- 女性健康 AI 智能体 · Amanda · 科学 & 科技 & 社会
+- 坐姿 AI 检测系统 · Hailey · 工程
+- 校园枪击检测系统 · James · 科学 & 科技 & 社会
+- 分子可视化教学平台 · Jason · 物理学
+- 居家老人辅助系统 · Jack · 工程
+- 智慧校园一体化平台 · Jevon · 计算机科学
+- 环保物联网分析平台 · Melody · 社会学
+- 音乐疗法分析平台 · Serena · 商学
+- 智慧街头医疗咨询平台 · Simon · 网络安全
+- Twitter 仇恨言论检测平台 · Nicole · 经济金融
+- AI 药物发现平台 · Victor · 化学
+- AI 舞蹈评分与改进系统 · Yvonne · 计算机科学
+
+### 耶鲁大学（Yale）· 2 位学生
+- 自闭症辅助平台 · Alex · 数学
+- 青少年心理互助平台 · Rachel · 金融数学
+
+### 普林斯顿大学（Princeton）· 2 位学生
+- 水体氮磷实时预测系统 · Andrew · 化学 & 环境
+- 网页搜索优化系统 · Witt · 生物医学工程
+
+### 宾夕法尼亚大学（UPenn）· 5 位学生
+- 互动叙事体验平台 · Henry · 经济学
+- 自闭症辅助游戏 · Kyle · 经济学
+- 智能时间管理平台 · Leon · 沃顿商学院
+- 自动驾驶对抗 AI 系统 · Lewis · 机器人
+- 帕金森康复手套 · Victor · 科技管理
+
+### 康奈尔大学（Cornell）· 10 位学生
+- 学生互动建议系统 · Alan · 物理学
+- 安全驾驶学习系统 · Charles · 数据科学
+- 互动视频定位系统 · Chris · 机械工程
+- 餐厅优惠积分平台 · Eiffel · 生物学
+- 无库存零售 AI 平台 · Jayden · 电气工程
+- AI 健康烘焙平台 · Julia · 化学
+- 2D 横版探险游戏 · Matthew · 金融
+- 钢琴指法分析系统 · Oscar · 计算机科学
+- AI 写作效率提升工具 · Stella · 计算机科学
+- AI 生产力系统 · Theo · 计算机科学
+
+### 加州理工学院（Caltech）· 5 位学生
+- 智能数学学习辅助系统 · April · 化学
+- 食物营养精准分析系统 · Danika · 生物医学
+- 智能家务机械臂 · Tim · 机械工程
+- 心理舒缓电子宠物 · Richard · 应用数学
+- 积极心理学 App · Ryan · 计算机科学
+
+### 卡内基梅隆大学（Carnegie Mellon）· 7 位学生
+- 金融市场预测系统 · Alex · 商学
+- 高尔夫训练系统 · Andy · 电子工程
+- 儿童艺术疗愈平台 · Carina · 人机交互
+- 智能水表 · Felix · 信息科学
+- 智能植物营养分析系统 · Helen · 机械工程
+- 智能阅读时间管理平台 · Richard · 计算机科学
+- 滑冰动作分析系统 · Yirina · 数据科学
+
+### 哥伦比亚大学（Columbia）· 4 位学生
+- 舞者伤病康复辅助系统 · Celia · 统计
+- CO₂ 监测电子项链 · Clara · 金融
+- 智能服装推荐平台 · Elara · 电气工程
+- 海洋垃圾监控与清理系统 · James · 化学
+
+### 布朗大学（Brown）· 2 位学生
+- 医疗信息辟谣平台 · Aria · 经济学
+- 艺术互动平台 · Jennifer · 心理学
+
+### 约翰霍普金斯大学（Johns Hopkins）· 8 位学生
+- 健康营养管理平台 · Annie · 计算机科学
+- 智能体育交友平台 · Austin · 软件工程
+- 公共卫生智能机器人 · Daniel · 电子工程
+- AI 残疾人跑步辅助系统 · Eddie · 计算机科学
+- 情感检测移动应用 · Ethan · 人工智能
+- 生态教育模拟平台 · Eva · 生物学
+- 音乐演出共享平台 · Serene · 环境
+- 智能回收助手 · William · 化学工程
+
+### 芝加哥大学（UChicago）· 4 位学生
+- 智能游泳池安全提醒系统 · Bruce · 商学
+- 运动员智能训练助手 · Daniel · 商学
+- 跑步机运动安全监控系统 · Joy · 商学
+- 健身与营养指导应用 · Mark · 电气工程
+
+### 伊利诺伊大学香槟分校（UIUC）· 5 位学生
+- 股票投资分析平台 · Elliot · 计算机科学
+- 自行车训练模拟系统 · Ivy · 化学
+- 数学学习文档编辑器 · Leo · 生物医学工程
+- AR 与 AI 室内环境优化系统 · Lily · 计算机科学
+- 舞蹈与音乐情感分析平台 · Keren · 计算机科学
+
+### 加州大学伯克利分校（UC Berkeley）· 14 位学生
+- 网络攻击检测系统 · Bob · 计算机科学
+- 环保足迹管理平台 · Blair · 金融
+- 游泳起跳智能训练系统 · Daniel · 数据科学
+- 英语学习课程生成平台 · Iris · 人工智能
+- 阅读理解辅助工具 · Jackson · 金融
+- DDoS 攻击识别系统 · Jess · 数据科学
+- 透析病患健康监控系统 · Jessica · 生物学
+- CPR 培训模拟系统 · Kay · 网络安全
+- 日语学习游戏 · Larry · 数据科学
+- 校车管理移动 App · Louis · 商学
+- 高中求助流程优化平台 · Mike · 计算机科学
+- 手语识别翻译平台 · Nora · 机械工程
+- 儿童课堂行为追踪系统 · Roger · 经济学
+- 老年药物调度与跟踪系统 · Zack · 生物医学工程
+
+### 西点军校（West Point）· 1 位学生
+- 气候变化信息平台 · Kerry · 数学
+
+### 范德堡大学（Vanderbilt）· 1 位学生
+- 唤醒与时间管理系统 · Brandon · 计算机科学
+
+### 加州大学洛杉矶分校（UCLA）· 12 位学生
+- 智能语言伙伴 · Carrie · 计算机科学
+- 音乐推荐系统 · Chloe · 生物医学工程
+- 音乐创作平台 · Gray · 计算机科学
+- 大学选择助手 · Leo · 物理学
+- 智能医疗移动平台 · Harvey · 计算机科学
+- 知识资源共享平台 · Jane · 人工智能
+- 互动教育模拟平台 · Joey · 人工智能
+- 检索增强生成系统 · Laurel · 电气工程
+- 地磁预报系统 · Luke · 计算机科学
+- 写作辅助工具 · Monica · 生物医学工程
+- 戒毒辅助 App · Phoebe · 生物医学工程
+- 滑冰技能培养平台 · Rachel · 化学
+
+### 西北大学（Northwestern）· 6 位学生
+- 环保社区平台 · Brandon · 计算机科学
+- 智能写作训练系统 · Cassy · 数据科学
+- 驾驶辅助系统 · Helena · 网络安全
+- 自行车骑行安全系统 · Jonathan · 电子工程
+- 智能穿戴式移动系统 · Oscar · 软件工程
+- 射击智能训练系统 · Spencer · 神经科学
+
+### 南加州大学（USC）· 3 位学生
+- 肤质分析与化妆品推荐平台 · Olivia · 生物学
+- 智能衣物管理系统 · Rebecca · 电气工程
+- 音乐生成应用 · Sophia · 生物学
+
+### 达特茅斯学院（Dartmouth）· 1 位学生
+- 智能节水花园系统 · Luke · 经济学
+
+### 杜克大学（Duke）· 2 位学生
+- 节能恒温系统 · Joshua · 电子工程
+- 响应式电池检测设备 · Leon · 计算机科学
+
+### 莱斯大学（Rice）· 1 位学生
+- 环境监测系统 · Chuck · 经济学
+
+### 埃默里大学（Emory）· 5 位学生
+- AI 药物效果预测系统 · Jacob · 计算机科学
+- 虚拟现实棒球训练系统 · Kevin · 商学
+- 化合物学习游戏 · Kevin · 计算机科学
+- 篮球投篮训练辅助系统 · Lucas · 生物医学工程
+- 智能列车座位推荐系统 · Peter · 计算机科学
+
+### 德克萨斯大学奥斯汀分校（UT Austin）· 3 位学生
+- 面部识别考勤系统 · Andy · 计算机科学
+- Airbnb 图片与评分关系分析 · Austin · 应用数学
+- 击剑裁判系统 · Thomas · 计算机科学
+
+### 纽约大学（NYU）· 11 位学生
+- 高效浏览器扩展工具 · Alice · 化学
+- 便携式取暖器研究 · Charles · 数学
+- 垃圾分类辅助机械臂 · Ella · 生物医学工程
+- 智能植物识别系统 · Evan · 商学
+- 医疗数据分析平台 · Justin · 游戏设计
+- 智能植物管理系统 · Steven · 商学
+- 室内空气质量监测系统 · Teddy · 经济学
+- 健康虚拟宠物 · Victor · 计算机科学
+- 食物营养管理平台 · Vincent · 经济学
+- 健身激励系统 · Winston · 计算机科学
+- 神话生物对战游戏 · Zach · 生物学
+
+### 普渡大学（Purdue）· 1 位学生
+- 世界导航游戏 · Nathan · 计算机科学
+
+### 密歇根大学（Michigan）· 3 位学生
+- 学校剩余食物处理平台 · Elaine · 经济金融
+- 时间管理助手 · Frank · 计算机科学
+- 股市分析与预测社交模型 · Gabriel · 物理学
+
+### 乔治城大学（Georgetown）· 1 位学生
+- 网球场地监控应用 · Harrison · 统计学
+
+### 加州大学圣地亚哥分校（UC San Diego）· 2 位学生
+- 工业酶活性优化研究 · Alice · 化学
+- 过敏风险评估系统 · Alisa · 生物学
+
+### 多伦多大学（Toronto）· 1 位学生
+- 海滩环境监测移动应用 · Esther · 机器人
+
+### 牛津大学（Oxford）· 1 位学生
+- 智能滤镜推荐系统 · Jerry · 数学
+
+
+## 案例详情
+### 智慧校园一体化平台（CampusFlow）
+学员：Jevon · 专业方向：计算机科学 · 录取：斯坦福大学（Stanford University）
+链接：https://01plus.ai/case/campus-platform.html
+
+Jevon 围绕校园运营与家校协作中的实际需求，开发了一套智慧校园一体化平台，覆盖校园管理、信息流转与家校沟通等核心模块，并通过全栈技术架构整合课程管理、消息通知、活动安排与学生服务等功能，提升校园日常运营与家校协作效率。
+
+问题：一所学校每天要处理课程、通知、活动和家校沟通，信息散落在十几个工具里，老师重复录入，家长找不到入口。
+
+- 实习：深入 Distributed Platform Engineering 方向科研，将分布式系统架构、数据同步与多节点服务稳定性应用于项目实践
+- 论文：发表论文《Architecting Scalable Mobile Platforms for K-12 Campus Digitalization》，并参与国际会议 SIIE
+- 竞赛：获 Pitch to the Future 一等奖、Orange County Science Fair 二等奖
+- 专利：提交美国临时专利申请（申请号 63/***,021）
+- 产品：完成智慧校园一体化平台：课程管理、消息通知、活动安排与家校沟通等模块，全栈架构
+- 发布：通过 Apple App Store 与 Google Play 官方审核正式上架，面向学校与家长开放使用
+- 品牌：创立品牌 CampusFlow Labs
+- 社会：推广至多个教育机构和社区，累计覆盖 8,000+ 名学生、教师与家长；获总统志愿服务奖（PVSA）
+- 推荐：获得科研导师及学校行政主管的高度推荐信与评价
+
+### 校园枪击预警系统（SafeSignal）
+学员：James · 专业方向：科学、科技与社会 · 录取：斯坦福大学（Stanford University）
+链接：https://01plus.ai/case/gunshot-alert.html
+
+James 聚焦校园公共安全问题，开发了一套实时枪击检测、定位与预警系统，通过多阵列声学采集与深度学习模型识别枪声并推算枪手位置，再将预警信息自动推送至校园安保部门，提升突发事件中的响应效率与安全保障能力。
+
+问题：突发事件里，最贵的是前三十秒。校园安保往往要等到有人报告，才知道事情发生在哪里。
+
+- 实习：深入 Applied Acoustic Machine Learning 方向科研，实践声学信号处理、事件检测模型训练与传感器阵列布设
+- 论文：发表论文《Deep Acoustic Event Detection and Multi-Point TDOA Localization for Indoor Gunshot Response Systems》，并参与国际会议 ICAISTS
+- 竞赛：获 Future Lab Investor Pitch 优胜奖、Orange County Science Fair 一等奖、Congressional App Challenge 二等奖
+- 专利：提交美国临时专利申请（申请号 63/***,691）
+- 产品：完成声学传感 + AI 识别的校园枪击预警系统原型，并在校园真实环境中开展测试
+- 发布：预警 App 通过 Apple App Store 与 Google Play 官方审核上架，面向合作学校开放试点部署
+- 品牌：创立公益品牌与非营利组织 SafeSignal Initiative
+- 社会：在多个校园行政部门与安保团队中应用；获总统志愿服务奖（PVSA）
+- 推荐：获得科研导师及学校安保部门负责人的高度推荐信与评价
+
+### 临床试验招募平台（ClinicalAccess）
+学员：Jasmine · 专业方向：生物医学 · 录取：麻省理工学院（MIT）
+链接：https://01plus.ai/case/clinical-trials.html
+
+Jasmine 聚焦临床试验中患者获取信息与参与机会受限的问题，开发了一款患者匹配与招募平台，通过 AI 模型分析健康信息与试验适配度，为患者推荐更适合的临床试验，改善信息不透明、渠道分散与匹配效率不足等问题。
+
+问题：每年有成千上万项临床试验在招募，但最需要它们的患者往往不知道有这回事，也不知道自己是否符合条件。
+
+- 实习：深入 Biomedical Data Intelligence 方向科研，实践临床信息结构、医学数据处理方法与患者参与模型
+- 论文：发表论文《AI-Based Clinical Trial Matching Models for Underrepresented Patient Populations》，并参与国际会议 IEEE
+- 竞赛：获 Google IgniteCS Expo 优胜奖
+- 专利：提交美国临时专利申请（申请号 63/***,910）
+- 产品：完成临床试验智能匹配平台：患者画像、试验筛选与资格匹配
+- 发布：通过 Apple App Store 与 Google Play 官方审核正式上架，面向患者与家庭开放
+- 品牌：创立公益品牌与非营利组织 ClinicalAccess Alliance
+- 社会：应用于多个医院、社区诊所与养老中心，累计覆盖 200+ 名患者及其家庭；获总统志愿服务奖（PVSA）
+- 推荐：获得科研导师及社区医疗项目负责人的高度推荐信与评价
+
+### 盲人辅助导航系统（NavigationForAll）
+学员：Katherine · 专业方向：应用数学 · 录取：麻省理工学院（MIT）
+链接：https://01plus.ai/case/assistive-navigation.html
+
+Katherine 聚焦视障人群独立出行中的障碍识别与导航问题，开发了一套辅助导航系统，通过计算机视觉、数学特征建模与多模态反馈识别物体、估算深度并分析空间位置，再结合语音与振动提示，帮助用户实时判断障碍物的距离与方向。
+
+问题：对视障人士来说，一段几百米的路可能布满未知：台阶、停在人行道上的车、半开的门。她想让这些障碍提前说话。
+
+- 实习：深入 Spatial Modeling for Assistive Navigation 方向科研，实践特征提取、空间向量计算与场景几何分析
+- 论文：发表论文《Mathematical Modeling of Spatial Obstacle Estimation for Assistive Navigation Systems》，并参与会议 SIAM
+- 竞赛：获 Microsoft Imagine Cup 美国区冠军、Diamond Challenge 全球第一、Orange County Science Fair 一等奖；入围 Technovation Challenge 美国区
+- 专利：提交美国临时专利申请（申请号 63/***,568）
+- 产品：完成盲人辅助导航系统：胸前摄像头 + 手机 App 实时障碍识别与语音导航
+- 发布：通过 Apple App Store 与 Google Play 官方审核正式上架，并向视障社群开放
+- 品牌：创立公益品牌与非营利组织 NavigationForAll Initiative
+- 社会：应用于多个助残机构、社区康复中心与学校无障碍项目，累计覆盖 600+ 名视障用户及志愿者；获总统志愿服务奖（PVSA）
+- 推荐：获得科研导师及助残机构负责人的高度推荐信与评价
+
+### 街头医疗药物平台（StreetMed）
+学员：Victor · 专业方向：化学 · 录取：斯坦福大学 + 麻省理工学院（Stanford University · MIT）
+链接：https://01plus.ai/case/street-medicine.html
+
+Victor 聚焦医疗资源不足人群的用药与健康需求，开发了一款药物发现与街头医疗平台，通过 AI 模型分析小分子结构、药效与合理性，并提供基础药物信息与社区健康辅助服务，为缺乏医疗资源的人群提供更便捷的健康支持工具。
+
+问题：在义诊现场，一个常见的问题是：这个药和那个药能不能一起吃。缺乏医疗资源的人群，需要一个随手可查、可信的答案。
+
+- 实习：深入 Small-Molecule Prediction Models 方向科研，实践分子指纹、QSAR 模型、能量优化算法及药物结构预测
+- 论文：发表论文《AI-Assisted Prediction Models for Small-Molecule Drug Candidates Using Functional Descriptor Mapping》，并参与会议 ACS
+- 竞赛：获 Science Fair California 二等奖；入围 STS 300
+- 专利：提交美国临时专利申请（申请号 63/***,317）
+- 产品：完成街头医疗药物信息平台：药物信息、分子可视化与用药提示
+- 发布：通过 Apple App Store 与 Google Play 官方审核正式上架，并向社区诊所开放
+- 品牌：创立公益品牌与非营利组织 StreetMed Collective
+- 社会：应用于多个社区健康项目与义诊现场，累计覆盖 400+ 名用户；获总统志愿服务奖（PVSA）
+- 推荐：获得科研导师及社区医疗组织负责人的高度推荐信与评价
+
+### 一体化任务管理平台（Compact）
+学员：Leon · 专业方向：沃顿商学院 · 录取：宾夕法尼亚大学 · 沃顿商学院（UPenn · Wharton）
+链接：https://01plus.ai/case/task-platform.html
+
+Leon 从日常学习中的任务管理问题出发，开发了一套一体化学习任务管理平台，整合学习规划、目标分解、任务清单、考试管理与习惯追踪等核心功能，解决多个工具并用造成的信息分散、规划混乱与学习效率下降问题。
+
+问题：日历、待办、笔记、倒计时、打卡——一个高中生平均同时用五个工具管理学习，而真正的问题是它们互相不说话。
+
+- 实习：深入 User-Centered Product Engineering 方向科研，实践用户行为分析、数据驱动决策模型与产品结构设计
+- 论文：发表论文《Designing Unified Productivity Platforms for Multi-Task Student Environments》，并参与国际会议 ICCSIT
+- 竞赛：入围 Diamond Challenge
+- 专利：提交美国临时专利申请（申请号 63/***,253）
+- 产品：完成一体化任务管理平台：周计划、习惯追踪与进度看板
+- 发布：通过 Apple App Store 与 Google Play 官方审核正式上架，面向学生开放下载
+- 品牌：创立品牌 Compact Labs
+- 社会：推广至多个教育机构和社区，累计覆盖 2,000+ 名学生；获总统志愿服务奖（PVSA）
+- 推荐：获得科研导师及竞赛评审负责人的高度推荐信与评价
+
+### 青少年情绪互助平台（MindShare）
+学员：Rachel · 专业方向：心理学 · 录取：耶鲁大学（Yale University）
+链接：https://01plus.ai/case/peer-support.html
+
+Rachel 关注青少年情绪压力与同伴支持需求，开发了一款情绪互助平台，通过心理量表特征与共同困扰进行智能匹配，让拥有相似经历的学生相互支持与陪伴，并整合匿名倾诉、心理知识库与情绪趋势追踪等功能，提供持续的情绪支持。
+
+问题：很多青少年不愿意向大人开口，却愿意听一个经历过同样事情的同龄人说一句“我懂”。
+
+- 实习：深入 Emotion Regulation & Youth Mental Health 方向科研，实践心理测评、情绪追踪结构与支持系统设计
+- 论文：发表论文《Designing Peer-Matched Emotional Support Systems for Adolescents Using Psychological Profiling》，并参与会议 SRCD
+- 竞赛：入围 Youth Innovation in Mental Health Challenge
+- 专利：提交美国临时专利申请（申请号 63/***,913）
+- 产品：完成青少年情绪互助平台：情绪自评、同伴匹配与安全对话
+- 发布：通过 Apple App Store 与 Google Play 官方审核正式上架，并进入校园试点
+- 品牌：创立公益品牌与非营利组织 MindShare Youth
+- 社会：在五所学校落地应用，累计覆盖 800+ 名学生；获总统志愿服务奖（PVSA）
+- 推荐：获得科研导师及学校心理辅导部门负责人的高度推荐信与评价
+
+### 跑步姿态与康复平台（GaitHealth）
+学员：Eddie · 专业方向：生物医学工程 · 录取：约翰霍普金斯大学（Johns Hopkins University）
+链接：https://01plus.ai/case/gait-rehab.html
+
+Eddie 聚焦跑步姿态与运动康复问题，开发了一款姿态分析与康复平台，通过手机摄像头捕捉身体关键点，分析膝关节角度、落脚模式、步频与躯干稳定度等指标，并结合语音与图像提示提供个性化矫正建议，降低运动损伤与二次伤害风险。
+
+问题：大多数跑步损伤不是因为跑得多，而是因为跑得不对。一部手机就能看到的姿态问题，不该等到受伤才被发现。
+
+- 实习：深入 Human Movement Modeling 方向科研，实践运动学、人体生物力学与临床康复参数
+- 论文：发表论文《AI-Driven Posture Correction Framework for Lower-Limb Rehabilitation Using Real-Time Gait Estimation》，并参与国际会议 IEEE
+- 竞赛：获 ISEF 二等奖
+- 专利：提交美国临时专利申请（申请号 63/***,274）
+- 产品：完成跑步姿态与康复平台：手机视频姿态估计、关节角度分析与康复建议
+- 发布：通过 Apple App Store 与 Google Play 官方审核正式上架，并进入康复诊所试用
+- 品牌：创立公益品牌与非营利组织 GaitHealth Initiative
+- 社会：应用于多个康复诊所、物理治疗中心及跑步俱乐部，累计覆盖 450+ 名用户；获总统志愿服务奖（PVSA）
+- 推荐：获得科研导师及康复中心负责人的高度推荐信与评价
+
+### 智能家务机械臂（HomeBot）
+学员：Tim · 专业方向：机械工程 · 录取：加州理工学院（Caltech）
+链接：https://01plus.ai/case/home-robot-arm.html
+
+Tim 从家庭自动化与辅助生活场景出发，开发了一套智能家务机械臂系统，整合机械结构、驱动传动、传感融合与智能控制，实现抓取、分类与搬运等基础任务，并结合运动学、动力学建模及视觉与力反馈，实现稳定运动与安全精准交互。
+
+问题：对行动不便的老人来说，弯腰捡起一只杯子可能是一天里最难的动作。他想做一只能在厨房台面上帮忙的手。
+
+- 实习：深入 Robotics Manipulation & Mechatronic Systems 方向科研，实践正逆运动学、力矩分析、回路设计与硬件调试
+- 论文：发表论文《Design and Control Optimization of a Modular Intelligent Household Robotic Arm》，并参与会议 CCSIT
+- 竞赛：获 California Science & Engineering Fair 优秀工程奖；入围 Diamond Challenge 全球赛
+- 专利：提交美国临时专利申请（申请号 63/***,647）
+- 产品：完成可复现实验级智能家务机械臂原型：视觉识别抓取与控制界面
+- 发布：开源发布硬件设计与控制代码，并在社区 STEM 中心展示
+- 品牌：创立品牌 HomeBot Lab
+- 社会：在社区 STEM 中心与中学机器人社团开展机械臂工作坊，累计覆盖 400+ 名学生；应用于辅助老年人与行动不便人群的家务场景
+- 推荐：获得大学机器人实验室导师、工程竞赛教练及社区合作机构负责人的高度推荐信与评价
+
+
+## 常见问题
+### 「一个项目 × 多元成果」具体怎么做？
+分四步：开展调研、明确选题、制定计划、全程陪跑。导师团队匹配高校实验室与行业顾问，学员在真实科研环境里推进项目，再由同一个项目延伸出竞赛、论文、专利申请、产品发布、品牌创立和社会应用，最终由教授等推荐人写出有内容的推荐信。
+
+### 适合哪些阶段的学生？
+适用于初中升高中、高中升本科和本科申硕博三个阶段，也覆盖计算机、工程、生物医学、化学、心理学、商科、社会科学、艺术与设计等不同专业方向。项目方向根据学员的兴趣和目标专业个性定制。
+
+### 录取结果如何？
+10 余年科创项目经验，700+ 位学员。哈耶普斯麻录取率 20%，Top 30 名校录取率 90%，Top 50 名校录取率 100%。2024–2026 年录取名单覆盖 MIT、哈佛、斯坦福、耶鲁、普林斯顿等 32 所院校，详见本页「录取结果」。
+
+### 一个项目通常需要多长时间？
+时间比较灵活，大多数项目在 1 年左右，具体节奏会根据项目难度、可投入时间和升学目标来定；也有学员在 11 年级下学期才开始。建议先与科研顾问沟通，制定个性化的项目方案与时间表。
+
+### 如何开始？
+扫描页面底部的微信二维码添加顾问，预约免费名校背景规划，我们会根据学员情况给出一份定制的项目策划书。
+

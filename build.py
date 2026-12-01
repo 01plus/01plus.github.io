@@ -20,6 +20,10 @@ SITE = "https://01plus.ai"
 GROWTH_ENDPOINT = os.environ.get("GROWTH_ENDPOINT", "https://cm-growth-liart.vercel.app/api/t")  # switch to https://growth.aira.ventures/api/t once its DNS is live
 GROWTH_SITE = "01plus"
 TODAY = datetime.date.today().isoformat()
+def git_date(*paths):  # last commit date of the sources, so lastmod / dateModified only move when content does
+    d = os.popen("git log -1 --format=%cs -- " + " ".join(paths)).read().strip()
+    return d or TODAY
+CASES_MODIFIED = git_date("cases/cases.json", "src/case-template.html")
 
 land = open("src/index.html", encoding="utf-8").read()
 carve = open("src/case-carvetrack.html", encoding="utf-8").read()
@@ -136,26 +140,43 @@ def shell(body, *, title, desc, path, root, og, jsonld=None, ogtype="website", r
         '<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui}img{max-width:100%}[hidden]{display:none!important}</style>\n'
         '</head>\n<body>\n' + externalize_fonts(body, root) + '\n' + beacon() + '</body>\n</html>\n')
 
-ORG = {"@context":"https://schema.org","@type":"EducationalOrganization","name":"01+ 名校背景提升","alternateName":"01plus",
+ORG = {"@context":"https://schema.org","@type":"EducationalOrganization","@id":SITE+"/#org","name":"01+ 名校背景提升","alternateName":["01+","01plus","01Plus","01+ 背景提升"],
        "url":SITE,"logo":SITE+"/assets/apple-touch-icon.png","description":"01+ 通过「一个项目 × 多元成果」培养模式，陪伴学员从一个真实项目出发，产出实习、论文、竞赛、专利、产品、发布、品牌、社会影响与推荐信等多元成果，申请世界名校。",
        "address":{"@type":"PostalAddress","streetAddress":"920 Roosevelt, Suite 200","addressLocality":"Irvine","addressRegion":"CA","addressCountry":"US"},
        "founder":{"@type":"Person","name":"孙宇","jobTitle":"创始人 · 计算机系终身教授"},"areaServed":["US","CN","CA"],"sameAs":["https://01plus.ai"],
        "email":"hello@01plus.ai","slogan":"一个项目，多元成果","knowsAbout":["名校背景提升","科研项目辅导","美国大学申请","青少年科创","AI 跨学科项目"]}
 SERVICE = {"@context":"https://schema.org","@type":"Service","name":"01+ 名校背景提升","serviceType":"升学背景提升与科研项目辅导","url":SITE+"/#method",
-       "provider":{"@type":"EducationalOrganization","name":"01+ 名校背景提升","url":SITE},"areaServed":["US","CN","CA"],
+       "provider":{"@id":SITE+"/#org"},"areaServed":["US","CN","CA"],
        "audience":{"@type":"EducationalAudience","educationalRole":"student","audienceType":"6–12 年级学生与大学在读学生"},
        "description":"以一个真实的核心项目为中心，陪伴学员从零到一把项目做实、做深，并围绕它产出实习、论文、竞赛、专利、产品、发布、品牌、社会影响与推荐信等多元成果。",
        "hasOfferCatalog":{"@type":"OfferCatalog","name":"多元成果","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":n}} for n in ["实习","论文","竞赛","专利","产品","发布","品牌","社会影响","推荐信"]]}}
 
 # ---------- landing ----------
 faq = re.findall(r'<details class="q">\s*<summary>(.*?)</summary>\s*<p>(.*?)</p>', land, re.S)
-land_ld = [ORG, SERVICE, {"@context":"https://schema.org","@type":"WebSite","name":"01+ 名校背景提升","url":SITE,"inLanguage":"zh-CN"}]
+land_ld = [ORG, SERVICE, {"@context":"https://schema.org","@type":"WebSite","@id":SITE+"/#site","name":"01+ 名校背景提升","alternateName":"01plus","url":SITE,"inLanguage":"zh-CN","publisher":{"@id":SITE+"/#org"}},
+           {"@context":"https://schema.org","@type":"ItemList","name":"01+ 学员项目案例","itemListElement":[{"@type":"ListItem","position":i+1,"name":f"{c['project']} · {c['name']} 录取{c['school']}","url":f"{SITE}/case/{c['slug']}.html"} for i,c in enumerate(cases)]}]
 if faq:
     land_ld.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":re.sub("<.*?>","",q).strip(),
         "acceptedAnswer":{"@type":"Answer","text":re.sub("<.*?>","",a).strip()}} for q,a in faq]})
+# The admissions board, the nine outcomes and the case grid are filled by JS; most crawlers and AI bots don't run it.
+# Prerender plain markup into those containers (the page's own script replaces it before first paint).
+def _e(x): return html.escape(x, quote=True)
+SCHOOLS = json.loads(re.search(r"const SCHOOLS=(\[.*?\]);\n", land, re.S).group(1))
+OUTS = re.findall(r"\['([^']+)','([A-Z]+)','[a-z]+'\]", re.search(r"const OUT=(\[.*?\]);", land).group(1))
+def prerender(page):
+    tiles = "".join(f'<div class="tile"><div class="hd"><div><h3>{_e(sc["n"])}</h3><small>{_e(sc["en"])}</small></div></div><div class="n"><b>{len(sc["p"])}</b>位学生</div><ul>'
+                    + "".join(f'<li>{_e(e[0])}<i>{_e(e[1])}{" · " + _e(e[2]) if e[2] else ""}</i></li>' for e in sc["p"]) + '</ul></div>' for sc in SCHOOLS)
+    outs = "".join(f'<div class="o"><b>{_e(a)}</b><small>{b}</small></div>' for a, b in OUTS)
+    grid = "".join(f'<a class="card" href="case/{c["slug"]}.html"><div class="t"><i>{_e(c["major"])}</i><h3>{_e(c["project"])}</h3><em>{_e(c["name"])} · {_e(c["school"])}</em></div></a>' for c in cases)
+    for old, new in (('<div class="tiles" id="tiles"></div>', f'<div class="tiles" id="tiles">{tiles}</div>'),
+                     ('<div class="grid" id="outs"></div>', f'<div class="grid" id="outs">{outs}</div>'),
+                     ('<div class="grid" id="caseGrid"></div>', f'<div class="grid" id="caseGrid">{grid}</div>')):
+        assert page.count(old) == 1, old
+        page = page.replace(old, new)
+    return page
 og_image("assets/hero.jpg", "assets/og-home.jpg") if not os.path.exists("assets/og-home.jpg") else None
 jpg("assets/hero.jpg", "assets/hero-720.jpg", width=720, q=80); webp("assets/hero.jpg", "assets/hero.webp", width=1400, q=70); webp("assets/hero.jpg", "assets/hero-720.webp", width=720, q=70)
-open("index.html","w",encoding="utf-8").write(shell(land, title="01+ 名校背景提升 · 一个项目，多元成果",
+open("index.html","w",encoding="utf-8").write(shell(prerender(land), title="01+ 名校背景提升 · 一个项目，多元成果",
     desc="01+ 名校背景提升：陪伴学员从一个真实项目出发，产出实习、论文、竞赛、专利、产品、发布、品牌、社会影响与推荐信等多元成果。哈耶普斯麻录取率 20%，Top 30 名校录取率 90%。",
     path="/", root="", og="assets/og-home.jpg", jsonld=land_ld))
 print("built index.html")
@@ -211,7 +232,8 @@ for i, c in enumerate(cases):
     title = f"{c['project']} · {c['name']} 录取{c['school']} · 01+ 案例"
     desc = f"{c['name']}，{c['major']}方向，{c['school']}录取。{c['summary'][:70]}…"
     ld = [{"@context":"https://schema.org","@type":"Article","headline":title,"inLanguage":"zh-CN","image":f"{SITE}/assets/cases/{c['slug']}-og.jpg",
-           "author":{"@type":"Organization","name":"01+ 名校背景提升"},"publisher":ORG,"description":c["summary"],"mainEntityOfPage":f"{SITE}/case/{c['slug']}.html","datePublished":"2026-10-29"},
+           "author":{"@type":"Organization","name":"01+ 名校背景提升"},"publisher":ORG,"description":c["summary"],"mainEntityOfPage":f"{SITE}/case/{c['slug']}.html","datePublished":"2026-10-29","dateModified":CASES_MODIFIED,
+           "about":[{"@type":"Thing","name":c["project"]},{"@type":"CollegeOrUniversity","name":c["schoolEn"]}],"keywords":[c["major"],c["school"],"名校背景提升","科研项目","美国大学申请"]},
           {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":SITE+"/"},{"@type":"ListItem","position":2,"name":"具体案例","item":SITE+"/#cases"},{"@type":"ListItem","position":3,"name":c["project"],"item":f"{SITE}/case/{c['slug']}.html"}]}]
     open(f"case/{c['slug']}.html","w",encoding="utf-8").write(shell(page, title=title, desc=desc, path=f"/case/{c['slug']}.html", root="../",
         og=f"assets/cases/{c['slug']}-og.jpg", jsonld=ld, ogtype="article"))
@@ -264,10 +286,19 @@ print("built 404.html")
 # ---------- sitemap, robots, llms.txt ----------
 urls = ["/", "/case/carvetrack.html"] + [f"/case/{c['slug']}.html" for c in cases]
 open("sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod><changefreq>{'weekly' if u=='/' else 'monthly'}</changefreq><priority>{'1.0' if u=='/' else '0.8'}</priority></url>\n" for u in urls) + "</urlset>\n")
-open("robots.txt","w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+    "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{git_date('src/index.html') if u=='/' else git_date('src/case-carvetrack.html') if 'carvetrack' in u else CASES_MODIFIED}</lastmod><changefreq>{'weekly' if u=='/' else 'monthly'}</changefreq><priority>{'1.0' if u=='/' else '0.8'}</priority></url>\n" for u in urls) + "</urlset>\n")
+AI_BOTS = ["GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","Claude-User","PerplexityBot","Perplexity-User","Google-Extended","Applebot-Extended","Bytespider","Baiduspider","bingbot","CCBot","Amazonbot","meta-externalagent"]
+open("robots.txt","w").write("User-agent: *\nAllow: /\n\n# AI search and answer engines are welcome\n" + "".join(f"User-agent: {b}\n" for b in AI_BOTS) + f"Allow: /\n\nSitemap: {SITE}/sitemap.xml\n")
 open("llms.txt","w",encoding="utf-8").write("# 01+ 名校背景提升\n\n> 01+ 通过「一个项目 × 多元成果」培养模式，陪伴学员从一个真实项目出发，产出实习、论文、竞赛、专利、产品、发布、品牌、社会影响与推荐信等多元成果，申请世界名校。总校位于美国加州 Irvine。\n\n"
     "## 核心数据\n- 10+ 年科创项目经验，700+ 位学员\n- 哈耶普斯麻录取率 20%；Top 30 名校录取率 90%；Top 50 名校录取率 100%\n- 2024–2026 录取名单覆盖 32 所院校，见首页\n\n## 方法\n开展调研 → 明确选题 → 制定计划 → 全程陪跑；围绕一个项目持续产出：实习、论文、竞赛、专利、产品、发布、品牌、社会影响、推荐信。\n\n## 案例\n" +
     "".join(f"- [{c['project']} · {c['name']} → {c['school']}]({SITE}/case/{c['slug']}.html)\n" for c in cases) +
     f"- [示例项目计划：CarveTrack 多模态滑雪传感器]({SITE}/case/carvetrack.html)\n\n## 联系\n微信扫码预约免费名校背景规划，获得定制策划书。地址：920 Roosevelt, Suite 200, Irvine, CA。官网 https://01plus.ai\n")
-print("wrote sitemap.xml, robots.txt, llms.txt")
+full = open("llms.txt", encoding="utf-8").read().replace("## 案例\n", "## 完整内容\n完整文本见 " + SITE + "/llms-full.txt\n\n## 案例\n")
+open("llms.txt", "w", encoding="utf-8").write(full)
+strip = lambda x: re.sub("<.*?>", "", x).strip()
+ff = ["# 01+ 名校背景提升 · 完整内容\n", f"来源：{SITE} · 更新：{git_date('src/index.html', 'cases/cases.json')}\n",
+      "## 录取结果 2024–2026\n" + "".join(f"### {sc['n']}（{sc['en']}）· {len(sc['p'])} 位学生\n" + "".join(f"- {e[0]} · {e[1]}" + (f" · {e[2]}" if e[2] else "") + "\n" for e in sc["p"]) + "\n" for sc in SCHOOLS),
+      "## 案例详情\n" + "".join(f"### {c['project']}（{c['en']}）\n学员：{c['name']} · 专业方向：{c['major']} · 录取：{c['school']}（{c['schoolEn']}）\n链接：{SITE}/case/{c['slug']}.html\n\n{c['summary']}\n\n问题：{c['problem']}\n\n" + "".join(f"- {zh}：{c['outcomes'][k]}\n" for k, zh, en in STEPS) + "\n" for c in cases),
+      "## 常见问题\n" + "".join(f"### {strip(q)}\n{strip(a)}\n\n" for q, a in faq)]
+open("llms-full.txt", "w", encoding="utf-8").write("\n".join(ff))
+print("wrote sitemap.xml, robots.txt, llms.txt, llms-full.txt")
