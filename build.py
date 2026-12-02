@@ -306,6 +306,35 @@ for fn in sorted(os.listdir("guides")):
     m = re.match(r"<!--(\{.*?\})-->\n", raw, re.S)
     g = json.loads(m.group(1)); g["slug"] = fn[:-5]; g["body"] = raw[m.end():]; g["updated"] = git_date(f"guides/{fn}")
     guides.append(g)
+# data piece: the admissions list analysed by field and by what the students built (numbers come from the list itself)
+_P = [(e[0], e[1], e[2], sc["n"]) for sc in SCHOOLS for e in sc["p"]]
+_F = [("计算机与数据", ["计算机科学","数据科学","人工智能","网络安全","软件工程"]), ("工程", ["生物医学工程","电气工程","机械工程","电子工程","工程","机器人"]),
+      ("自然科学与数学", ["生物学","化学","数学","物理学","神经科学","应用数学"]), ("商科与经济", ["商学","经济学","金融","经济金融","金融数学"])]
+_rows, _rest = [], [e for e in _P]
+for name, ms in _F:
+    hit = [e for e in _P if e[2] in ms]; _rest = [e for e in _rest if e not in hit]
+    _rows.append((name, hit))
+_rows.append(("人文社科、艺术与其他", _rest))
+_pct = lambda n: f"{round(100 * n / len(_P))}%"
+_built = sum(1 for e in _P if re.search("平台|系统|应用|工具|助手|游戏|智能体|手套|机械臂|机器人|设备|网站", e[0]))
+_biz = [e for e in _P if e[2] in _F[3][1]]
+_top = sorted(SCHOOLS, key=lambda sc: -len(sc["p"]))[:5]
+_an_lead = f"我们把 01+ 学员 2024–2026 届的 {len(_P)} 条录取记录按专业方向和项目内容做了统计。三个结论：{_pct(len(_rows[0][1]))} 的录取集中在计算机与数据方向，其余近七成来自工程、自然科学、商科与经济等方向；{_pct(_built)} 的项目是一个做出来的产品或系统，而不是一份报告；申请商科和经济的学生，同样是用一个真实的技术或运营项目来证明自己。"
+guides.append({"order": 8, "slug": "admissions-analysis", "updated": git_date("src/index.html"),
+    "title": f"{len(_P)} 条名校录取记录的统计：学员申请什么专业，做了什么项目", "h1": f"{len(_P)} 条名校录取记录里，学员都做了什么项目？",
+    "desc": f"01+ 对 2024–2026 届 {len(_P)} 条录取记录的统计：{len(SCHOOLS)} 所院校、{len(set(e[2] for e in _P if e[2]))} 个专业方向。按领域的分布、项目的共同特征，以及商科学生做什么项目。",
+    "lead": _an_lead, "cases": ["task-platform", "street-medicine", "peer-support"],
+    "faq": [["这些数字是怎么统计的？", f"全部来自 01+ 官网公布的 2024–2026 届录取名单，共 {len(_P)} 条记录、{len(SCHOOLS)} 所院校。同一位学员被多所学校录取时按多条记录计算。专业方向按学员申请的方向归入五个领域。"],
+            ["是不是只有想学计算机的学生才适合做项目？", f"不是。计算机与数据方向占 {_pct(len(_rows[0][1]))}，其余来自工程、自然科学、商科与经济、人文社科等方向。项目的形式会随方向变化，方法是相同的。"],
+            ["完整的名单在哪里看？", "在本站的录取结果页，按学校和专业方向列出了每一条记录对应的项目。"]],
+    "body": ('<div class="key"><p><b>一句话：</b>不同专业的学生，都是用一个做出来的真实项目来说明自己，只是项目的形式不同。</p></div>'
+        '<h2>按领域的分布</h2><div class="tw"><table><tr><th>领域</th><th>录取记录</th><th>占比</th><th>项目举例</th></tr>'
+        + "".join(f'<tr><td>{n}</td><td>{len(h)}</td><td>{_pct(len(h))}</td><td>{esc("、".join(x[0] for x in h[:3]))}</td></tr>' for n, h in _rows) + '</table></div>'
+        f'<p>名单一共覆盖 {len(set(e[2] for e in _P if e[2]))} 个具体的专业方向。记录最多的五所学校是：' + "、".join(f'{sc["n"]}（{len(sc["p"])}）' for sc in _top) + '。</p>'
+        f'<h2>项目的共同特征：做出来的东西</h2><p>{len(_P)} 个项目里，有 {_built} 个（{_pct(_built)}）从名称就能看出是一个可以运行、可以被使用的成果：平台、系统、应用、工具或硬件装置。这和「写一篇综述」或「参加一次夏校」是不同性质的经历：它有使用者，有可以演示的结果，也更容易延伸出论文、竞赛和专利。</p>'
+        f'<h2>商科和经济方向的学生做什么</h2><p>申请商科与经济方向的 {len(_biz)} 条记录，对应的项目包括：' + esc("、".join(dict.fromkeys(x[0] for x in _biz[:8]))) + '。它们的共同点是从一个真实的经营或社会问题出发，做出一个可以使用的产品。</p>'
+        '<h2>这对选题意味着什么</h2><ul><li><b>方向不设限。</b>无论想读什么专业，都可以找到一个能做出来的项目。</li><li><b>先想清楚谁会用。</b>有使用者的项目，才有数据、反馈和故事。</li><li><b>做出来再谈成果。</b>论文、竞赛、专利都是从一个完成的项目延伸出来的。</li></ul>'
+        '<p>完整名单见<a href="../admissions.html">录取结果</a>，选题方法见<a href="choosing-a-research-project.html">高中生科研项目怎么选</a>。</p>')})
 guides.sort(key=lambda g: g["order"])
 for g in guides:
     others = [o for o in guides if o is not g]
