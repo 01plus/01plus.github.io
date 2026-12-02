@@ -25,6 +25,7 @@
 - [高中生科创竞赛怎么选？](https://01plus.ai/guide/competitions.html)：先有项目，再选比赛。本文按研究型、应用开发型、创业型、学科型四类介绍 ISEF、Regeneron STS、国会 App 挑战赛、Conrad Challenge 等主要赛事，并说明怎样用一个项目参加多项比赛。
 - [高中生申请专利，对申请有用吗？](https://01plus.ai/guide/patents.html)：专利能证明项目里有学生自己的原创设计，但它的价值取决于背后的项目。本文说明美国临时专利申请与正式申请的区别、基本流程，以及在申请材料中如何如实表述。
 - [6–12 年级背景提升，每个年级该做什么？](https://01plus.ai/guide/grade-by-grade-plan.html)：初中阶段探索兴趣，9 年级确定方向，10 年级启动核心项目，11 年级集中产出成果，12 年级上学期完成申请。本文给出按年级的时间规划表，以及起步较晚时的调整办法。
+- [尔湾高中生有哪些科研机会？](https://01plus.ai/guide/irvine-research-opportunities.html)：住在尔湾和橙县的高中生，科研机会大致有四类：UC Irvine 面向高中生的暑期项目、COSMOS 等加州大学项目、从学校到橙县的科学展，以及有导师指导的长期自主项目。本文说明各类的特点和选择方法。
 
 ## 案例
 - [智慧校园一体化平台 · Jevon → 斯坦福大学](https://01plus.ai/case/campus-platform.html)
