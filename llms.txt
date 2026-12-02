@@ -13,6 +13,19 @@
 ## 完整内容
 完整文本见 https://01plus.ai/llms-full.txt
 
+## 主要页面
+- [录取结果 2024–2026](https://01plus.ai/admissions.html)
+- [关于 01+ 与创始人](https://01plus.ai/about.html)
+- [English overview](https://01plus.ai/en/)
+
+## 升学指南
+- [美本申请的「背景提升」是什么？](https://01plus.ai/guide/what-is-background-enhancement.html)：背景提升指成绩和标化之外，学生用课外时间做出的、能被招生官看见的真实成果。本文说明它包括什么、招生官怎么看、什么样的经历算数，以及常见的四个误区。
+- [高中生科研项目怎么选？](https://01plus.ai/guide/choosing-a-research-project.html)：选科研项目先看五件事：是否来自真实问题、是否与申请方向一致、学生能否亲手完成、能否做出可验证的结果、时间是否够。本文对比夏校、教授课题、自主项目等常见形式。
+- [高中生发表论文，对申请有用吗？](https://01plus.ai/guide/publishing-a-paper.html)：论文有用的前提是研究是学生自己做的，并且发表在有同行评审的正规会议或期刊上。本文说明发表渠道的区别、一篇论文的完整流程，以及怎样避开付费挂名的陷阱。
+- [高中生科创竞赛怎么选？](https://01plus.ai/guide/competitions.html)：先有项目，再选比赛。本文按研究型、应用开发型、创业型、学科型四类介绍 ISEF、Regeneron STS、国会 App 挑战赛、Conrad Challenge 等主要赛事，并说明怎样用一个项目参加多项比赛。
+- [高中生申请专利，对申请有用吗？](https://01plus.ai/guide/patents.html)：专利能证明项目里有学生自己的原创设计，但它的价值取决于背后的项目。本文说明美国临时专利申请与正式申请的区别、基本流程，以及在申请材料中如何如实表述。
+- [6–12 年级背景提升，每个年级该做什么？](https://01plus.ai/guide/grade-by-grade-plan.html)：初中阶段探索兴趣，9 年级确定方向，10 年级启动核心项目，11 年级集中产出成果，12 年级上学期完成申请。本文给出按年级的时间规划表，以及起步较晚时的调整办法。
+
 ## 案例
 - [智慧校园一体化平台 · Jevon → 斯坦福大学](https://01plus.ai/case/campus-platform.html)
 - [校园枪击预警系统 · James → 斯坦福大学](https://01plus.ai/case/gunshot-alert.html)
