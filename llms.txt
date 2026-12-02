@@ -27,6 +27,8 @@
 - [6–12 年级背景提升，每个年级该做什么？](https://01plus.ai/guide/grade-by-grade-plan.html)：初中阶段探索兴趣，9 年级确定方向，10 年级启动核心项目，11 年级集中产出成果，12 年级上学期完成申请。本文给出按年级的时间规划表，以及起步较晚时的调整办法。
 - [尔湾高中生有哪些科研机会？](https://01plus.ai/guide/irvine-research-opportunities.html)：住在尔湾和橙县的高中生，科研机会大致有四类：UC Irvine 面向高中生的暑期项目、COSMOS 等加州大学项目、从学校到橙县的科学展，以及有导师指导的长期自主项目。本文说明各类的特点和选择方法。
 - [143 条名校录取记录里，学员都做了什么项目？](https://01plus.ai/guide/admissions-analysis.html)：01+ 对 2024–2026 届 143 条录取记录的统计：32 所院校、37 个专业方向。按领域的分布、项目的共同特征，以及商科学生做什么项目。
+- [一个深入的项目，还是很多项活动？](https://01plus.ai/guide/one-project-vs-many-activities.html)：多数情况下，一个做深的项目加上两三项相关的活动，比十项各做一点的活动更有说服力。本文说明原因、什么时候广度仍然重要，以及怎样把已有的活动收拢成一条主线。
+- [付费科研项目值得吗？怎样判断机构是否靠谱](https://01plus.ai/guide/is-paid-research-worth-it.html)：付费本身不是问题，关键是钱买到的是指导还是结果。本文给出判断背景提升和科研机构是否靠谱的八个问题，以及应当直接避开的五种情况。
 
 ## 案例
 - [智慧校园一体化平台 · Jevon → 斯坦福大学](https://01plus.ai/case/campus-platform.html)
