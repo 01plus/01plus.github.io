@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__)); os.chdir(ROOT)
 SITE = "https://01plus.ai"
 # Growth beacon (first-party analytics, see github.com/sunyu912/cm-growth). Empty = not shipped.
 # Production value once deployed: https://growth.aira.ventures/api/t ; the preview wrapper points it at localhost.
-GROWTH_ENDPOINT = os.environ.get("GROWTH_ENDPOINT", "https://cm-growth-liart.vercel.app/api/t")  # switch to https://growth.aira.ventures/api/t once its DNS is live
+GROWTH_ENDPOINT = os.environ.get("GROWTH_ENDPOINT", "https://growth.aira.ventures/api/t")  # own domain: *.vercel.app is unreachable from mainland China
 GROWTH_SITE = "01plus"
 TODAY = datetime.date.today().isoformat()
 def git_date(*paths):  # last commit date of the sources, so lastmod / dateModified only move when content does
