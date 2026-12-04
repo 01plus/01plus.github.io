@@ -305,6 +305,7 @@ for fn in sorted(os.listdir("guides")):
     raw = open(f"guides/{fn}", encoding="utf-8").read()
     m = re.match(r"<!--(\{.*?\})-->\n", raw, re.S)
     g = json.loads(m.group(1)); g["slug"] = fn[:-5]; g["body"] = raw[m.end():]; g["updated"] = git_date(f"guides/{fn}")
+    g["published"] = os.popen(f"git log --diff-filter=A --format=%cs -- guides/{fn}").read().split()[-1:] or [TODAY]; g["published"] = g["published"][0]
     guides.append(g)
 # data piece: the admissions list analysed by field and by what the students built (numbers come from the list itself)
 _P = [(e[0], e[1], e[2], sc["n"]) for sc in SCHOOLS for e in sc["p"]]
@@ -320,7 +321,7 @@ _built = sum(1 for e in _P if re.search("平台|系统|应用|工具|助手|游�
 _biz = [e for e in _P if e[2] in _F[3][1]]
 _top = sorted(SCHOOLS, key=lambda sc: -len(sc["p"]))[:5]
 _an_lead = f"我们把 01+ 学员 2024–2026 届的 {len(_P)} 条录取记录按专业方向和项目内容做了统计。三个结论：{_pct(len(_rows[0][1]))} 的录取集中在计算机与数据方向，其余近七成来自工程、自然科学、商科与经济等方向；{_pct(_built)} 的项目是一个做出来的产品或系统，而不是一份报告；申请商科和经济的学生，同样是用一个真实的技术或运营项目来证明自己。"
-guides.append({"order": 8, "slug": "admissions-analysis", "updated": git_date("src/index.html"),
+guides.append({"order": 8, "cat": "选择", "slug": "admissions-analysis", "updated": git_date("src/index.html"), "published": "2026-12-01",
     "title": f"{len(_P)} 条名校录取记录的统计：学员申请什么专业，做了什么项目", "h1": f"{len(_P)} 条名校录取记录里，学员都做了什么项目？",
     "desc": f"01+ 对 2024–2026 届 {len(_P)} 条录取记录的统计：{len(SCHOOLS)} 所院校、{len(set(e[2] for e in _P if e[2]))} 个专业方向。按领域的分布、项目的共同特征，以及商科学生做什么项目。",
     "lead": _an_lead, "cases": ["task-platform", "street-medicine", "peer-support"],
@@ -336,22 +337,29 @@ guides.append({"order": 8, "slug": "admissions-analysis", "updated": git_date("s
         '<h2>这对选题意味着什么</h2><ul><li><b>方向不设限。</b>无论想读什么专业，都可以找到一个能做出来的项目。</li><li><b>先想清楚谁会用。</b>有使用者的项目，才有数据、反馈和故事。</li><li><b>做出来再谈成果。</b>论文、竞赛、专利都是从一个完成的项目延伸出来的。</li></ul>'
         '<p>完整名单见<a href="../admissions.html">录取结果</a>，选题方法见<a href="choosing-a-research-project.html">高中生科研项目怎么选</a>。</p>')})
 guides.sort(key=lambda g: g["order"])
+# hub sections, in reading order; every guide names one of them in its "cat"
+GCATS = [("入门", "先弄清楚", "背景提升是什么，一个项目还是多项活动，以及每个年级、每个月该做什么。"),
+         ("项目", "选题与做项目", "选什么项目、不同方向怎么做，以及用 AI 工具时的边界。"),
+         ("成果", "成果与申请材料", "论文、竞赛、专利，以及怎样把它们写进活动列表。"),
+         ("选择", "判断与数据", "怎样判断一家机构，以及 01+ 学员录取记录的统计。")]
+assert all(g.get("cat") in [c[0] for c in GCATS] for g in guides), [g["slug"] for g in guides if g.get("cat") not in [c[0] for c in GCATS]]
 for g in guides:
-    others = [o for o in guides if o is not g]
+    others = ([o for o in guides if o is not g and o["cat"] == g["cat"]] + [o for o in guides if o["cat"] != g["cat"]])[:6]
     body = (g["body"]
         + '<h2>相关案例</h2>' + case_cards(g["cases"], "../")
         + '<h2>常见问题</h2>' + "".join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in g["faq"])
-        + '<h2>继续阅读</h2><ul class="cards">' + "".join(f'<li><a href="{o["slug"]}.html"><b>{esc(o["h1"])}</b></a></li>' for o in others) + '</ul>')
+        + '<h2>继续阅读</h2><ul class="cards">' + "".join(f'<li><a href="{o["slug"]}.html"><b>{esc(o["h1"])}</b></a></li>' for o in others) + '</ul>'
+        + f'<p>全部 {len(guides)} 篇见<a href="./">升学指南</a>。</p>')
     url = f"/guide/{g['slug']}.html"
     ld = [{"@context":"https://schema.org","@type":"Article","headline":g["title"],"description":g["desc"],"inLanguage":"zh-CN","image":SITE+"/assets/og-home.jpg",
-           "author":{"@id":SITE+"/#org"},"publisher":ORG,"mainEntityOfPage":SITE+url,"datePublished":"2026-12-01","dateModified":g["updated"]},
+           "author":{"@id":SITE+"/#org"},"publisher":ORG,"mainEntityOfPage":SITE+url,"datePublished":g["published"],"dateModified":g["updated"]},
           faq_ld(g["faq"]), bc(("首页","/"),("升学指南","/guide/"),(g["h1"],url))]
     DOC_URLS.append((doc_page(f"guide/{g['slug']}.html", root="../", title=g["title"] + " · 01+", desc=g["desc"], h1=esc(g["h1"]), lead=esc(g["lead"]),
         meta=f'<span>01+ 名校背景提升 教研团队</span><span>更新于 {g["updated"]}</span>', crumb='<a href="../">首页</a> › <a href="./">升学指南</a>', back=("升学指南", "./"), body=body, jsonld=ld), g["updated"]))
-gdesc = "01+ 升学指南：用问答的方式讲清楚美本申请背景提升的关键问题，包括背景提升是什么、科研项目怎么选、论文发表、科创竞赛、专利申请和 6–12 年级时间规划。"
+gdesc = "01+ 升学指南：用问答的方式讲清楚美本申请背景提升的关键问题，包括背景提升是什么、申请时间线、科研项目怎么选、计算机与 AI 方向的项目、论文发表、科创竞赛、专利申请，以及活动列表怎么写。"
 DOC_URLS.append((doc_page("guide/index.html", root="../", title="升学指南：美本申请背景提升的关键问题 · 01+", desc=gdesc, h1="升学指南", lead=esc(gdesc.split("：",1)[1]),
     meta=f'<span>共 {len(guides)} 篇</span><span>更新于 {max(g["updated"] for g in guides)}</span>', crumb='<a href="../">首页</a>', ogtype="website",
-    body='<ul class="cards">' + "".join(f'<li><a href="{g["slug"]}.html"><b>{esc(g["h1"])}</b><span>{esc(g["desc"])}</span></a></li>' for g in guides) + '</ul>',
+    body="".join(f'<h2 id="{dict(入门="start", 项目="projects", 成果="results", 选择="choosing")[k]}">{t}</h2><p>{d}</p><ul class="cards">' + "".join(f'<li><a href="{g["slug"]}.html"><b>{esc(g["h1"])}</b><span>{esc(g["desc"])}</span></a></li>' for g in guides if g["cat"] == k) + '</ul>' for k, t, d in GCATS),
     jsonld=[{"@context":"https://schema.org","@type":"CollectionPage","name":"01+ 升学指南","url":SITE+"/guide/","inLanguage":"zh-CN","hasPart":[{"@type":"Article","headline":g["title"],"url":f"{SITE}/guide/{g['slug']}.html"} for g in guides]}, bc(("首页","/"),("升学指南","/guide/"))]), max(g["updated"] for g in guides)))
 print(f"built {len(guides)} guides + index")
 
